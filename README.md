@@ -26,6 +26,24 @@ python main.py --reference-file policy.txt --answer-file answer.txt
 
 The command prints JSON with one result per sentence-level claim, an explanation, matching evidence, and summary counts. `examples/sample_cases.json` contains the three assessment examples.
 
+## Web interface
+
+Launch the Streamlit interface locally:
+
+```powershell
+streamlit run app.py
+```
+
+Paste the reference document and generated answer into the two text areas, then select **Verify answer**. The page displays summary counts, each claim's verdict and explanation, matching reference evidence, and the complete structured JSON. The interface calls `src.checker.verify_answer`; it does not contain a second copy of the verification logic.
+
+### Deploy with Streamlit Community Cloud
+
+1. Push this repository to GitHub.
+2. In Streamlit Community Cloud, create an app from the repository and choose `app.py` as the entrypoint.
+3. Deploy. Streamlit installs the dependencies from `requirements.txt`.
+
+No secrets or external API credentials are needed. For another hosting provider, install `requirements.txt` and use `streamlit run app.py` as the start command.
+
 ## Test
 
 ```powershell
