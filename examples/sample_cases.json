@@ -1,0 +1,20 @@
+[
+  {
+    "name": "supported return window",
+    "reference": "Customers can return unused products within 30 days.",
+    "answer": "Customers can return unused products within 30 days.",
+    "expected": "SUPPORTED"
+  },
+  {
+    "name": "unsupported shipping benefit",
+    "reference": "Customers can return unused products within 30 days.",
+    "answer": "Customers receive free shipping on every return.",
+    "expected": "UNSUPPORTED"
+  },
+  {
+    "name": "conflicting return deadline",
+    "reference": "Customers can return unused products within 30 days.",
+    "answer": "Customers can return products within 60 days.",
+    "expected": "PARTIAL"
+  }
+]
